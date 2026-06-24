@@ -44,7 +44,10 @@
 
         .hero {
             height: 90vh;
-            background: url('https://images.unsplash.com/photo-1633412802994-5c058f151b66?w=1600') center/cover;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)),
+                url('https://loremflickr.com/1600/900/3dprinter?lock=50')
+                center/cover;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -123,6 +126,7 @@
             height: 250px;
             object-fit: cover;
             border-radius: 15px;
+            background: #e5e7eb;
         }
 
         .review {
@@ -241,23 +245,31 @@
 
         <div class="gallery">
             <img
-                src="https://images.unsplash.com/photo-1615946027884-5b6623222bf4?w=800"
-                alt="3D printing machine"
+                src="https://loremflickr.com/800/600/3dprinting,figurine?lock=101"
+                alt="3D-printed figurine"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/1e3a8a/ffffff?text=3D+Printed+Figurine';"
             >
 
             <img
-                src="https://images.unsplash.com/photo-1633412802994-5c058f151b66?w=800"
-                alt="3D printed object"
+                src="https://loremflickr.com/800/600/3dprinting,prototype?lock=102"
+                alt="3D-printed prototype"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/1e3a8a/ffffff?text=3D+Printed+Prototype';"
             >
 
             <img
-                src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?w=800"
-                alt="3D printing technology"
+                src="https://loremflickr.com/800/600/3dprinting,model?lock=103"
+                alt="Custom 3D-printed model"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/1e3a8a/ffffff?text=Custom+3D+Model';"
             >
 
             <img
-                src="https://images.unsplash.com/photo-1602524817947-f6a53d5f5f98?w=800"
-                alt="Custom 3D printed model"
+                src="https://loremflickr.com/800/600/3dprinter,plastic?lock=104"
+                alt="3D-printed plastic model"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/1e3a8a/ffffff?text=3D+Printed+Product';"
             >
         </div>
     </section>
